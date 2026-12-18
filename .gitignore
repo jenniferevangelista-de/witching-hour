@@ -38,3 +38,5 @@ video/paper/voices/
 video/paper/*.mp4
 video/paper/timeline.json
 video/paper/*.log*
+*.mbtree
+*.log.mbtree
